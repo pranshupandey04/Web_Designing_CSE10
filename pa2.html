@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pranshu Pandey | Portfolio</title>
+    <style>
+        /* Reset and Base Styling */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            -webkit-print-color-adjust: exact !important;
+            print-color-adjust: exact !important;
+        }
+
+        body {
+            background-color: #f4f6f9;
+            display: flex;
+            justify-content: center;
+            padding: 30px 15px;
+        }
+
+        /* Outer Border Frame */
+        .portfolio-container {
+            background-color: #ffffff;
+            width: 100%;
+            max-width: 850px;
+            border: 3px solid #163b65;
+            border-radius: 15px;
+            padding: 15px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Dark Blue Header Banner */
+        .main-header {
+            background-color: #0b2d52;
+            color: #ffffff;
+            padding: 20px 25px;
+            border-radius: 10px;
+        }
+
+        .main-header h1 {
+            font-size: 26px;
+            letter-spacing: 1px;
+        }
+
+        .main-header span {
+            font-weight: 500;
+        }
+
+        /* Subtitle below Header */
+        .subtitle {
+            color: #4a5568;
+            font-size: 13px;
+            margin: 8px 0 6px 25px;
+        }
+
+        /* Navigation Bar with Flexbox & Hover Effects */
+        .navbar {
+            background-color: #133c6b;
+            padding: 12px 30px;
+        }
+
+        .navbar ul {
+            list-style: none;
+            display: flex;
+            justify-content: flex-end;
+            gap: 35px;
+        }
+
+        .navbar a {
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            padding: 5px 8px;
+            border-radius: 4px;
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+
+        .navbar a:hover {
+            background-color: #ffffff;
+            color: #0b2d52;
+        }
+
+        /* Main Profile Card */
+        .profile-card {
+            display: flex;
+            align-items: center;
+            gap: 45px;
+            margin: 25px 20px;
+            padding: 35px 40px;
+            border: 1px solid #d1dce8;
+            border-radius: 12px;
+            background-color: #ffffff;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+        }
+
+        /* Avatar Graphic Styling */
+        .avatar {
+            width: 170px;
+            height: 170px;
+            background-color: #d4e6f9;
+            border: 3px solid #2b7bc0;
+            border-radius: 50%;
+            position: relative;
+            overflow: hidden;
+            flex-shrink: 0;
+        }
+
+        .avatar-head {
+            width: 56px;
+            height: 56px;
+            background-color: #cc9976;
+            border-radius: 50%;
+            position: absolute;
+            top: 28px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        .avatar-body {
+            width: 105px;
+            height: 85px;
+            background-color: #1d3c63;
+            border-radius: 45px 45px 0 0;
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        /* About Me & Skills Typography */
+        .profile-details h2 {
+            color: #0d4785;
+            font-size: 22px;
+            margin-bottom: 10px;
+        }
+
+        .profile-details p {
+            color: #333333;
+            font-size: 14.5px;
+            line-height: 1.5;
+            margin-bottom: 22px;
+        }
+
+        .skills-section h3 {
+            color: #0d4785;
+            font-size: 16px;
+            margin-bottom: 12px;
+        }
+
+        /* Skill Badges */
+        .skills-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .badge {
+            color: #ffffff;
+            font-size: 12px;
+            font-weight: 600;
+            padding: 8px 18px;
+            border-radius: 6px;
+            text-align: center;
+            min-width: 80px;
+        }
+
+        .html { background-color: #e46c22; }
+        .css { background-color: #2674c4; }
+        .js { background-color: #e0b014; }
+        .react { background-color: #169aa8; }
+
+        /* Extra Sections (Projects & Contact) */
+        .extra-section {
+            margin: 20px;
+            padding: 20px 25px;
+            border: 1px solid #d1dce8;
+            border-radius: 10px;
+        }
+
+        .extra-section h3 {
+            color: #0d4785;
+            margin-bottom: 10px;
+            font-size: 18px;
+        }
+
+        .project-item {
+            margin-bottom: 10px;
+        }
+
+        .project-item h4 {
+            color: #133c6b;
+            font-size: 15px;
+        }
+
+        .project-item p, .extra-section p {
+            color: #444444;
+            font-size: 14px;
+        }
+
+        /* Footer */
+        .main-footer {
+            background-color: #0b2d52;
+            color: #ffffff;
+            text-align: center;
+            padding: 12px;
+            border-radius: 8px;
+            font-size: 13px;
+            margin-top: 20px;
+        }
+
+        /* Print / PDF Styling */
+        @media print {
+            body {
+                background-color: #ffffff;
+                padding: 0;
+            }
+            .portfolio-container {
+                box-shadow: none;
+                max-width: 100%;
+                margin: 0 auto;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="portfolio-container">
+        <!-- Header Section -->
+        <header class="main-header">
+            <h1>PRANSHU PANDEY <span>| Portfolio</span></h1>
+        </header>
+        <p class="subtitle">Web Developer &bull; Student &bull; Technology Enthusiast</p>
+
+        <!-- Navigation Bar -->
+        <nav class="navbar">
+            <ul>
+                <li><a href="#home">HOME</a></li>
+                <li><a href="#about">ABOUT</a></li>
+                <li><a href="#skills">SKILLS</a></li>
+                <li><a href="#projects">PROJECTS</a></li>
+                <li><a href="#contact">CONTACT</a></li>
+            </ul>
+        </nav>
+
+        <!-- Main Profile Card -->
+        <main id="home" class="profile-card">
+            <div class="profile-image-container">
+                <div class="avatar">
+                    <div class="avatar-head"></div>
+                    <div class="avatar-body"></div>
+                </div>
+            </div>
+
+            <div class="profile-details">
+                <section id="about">
+                    <h2>About Me</h2>
+                    <p>I am a Computer Science and Engineering undergraduate at ABES Engineering College, driven by a passion for solving complex problems through clean, efficient code. Currently pursuing my B.Tech, I enjoy bridging the gap between theoretical computer science concepts and practical, real-world software development.</p>
+                </section>
+
+                <section id="skills" class="skills-section">
+                    <h3>Technical Skills</h3>
+                    <div class="skills-list">
+                        <span class="badge html">HTML5</span>
+                        <span class="badge css">CSS3</span>
+                        <span class="badge js">JavaScript</span>
+                        <span class="badge react">React</span>
+                    </div>
+                </section>
+            </div>
+        </main>
+
+        <!-- Academic Projects Section -->
+        <section id="projects" class="extra-section">
+            <h3>Academic Projects</h3>
+            <div class="project-item">
+                <h4>Student Management System</h4>
+                <p>Built a responsive web portal using HTML, CSS, and JavaScript to manage student records.</p>
+            </div>
+            <div class="project-item">
+                <h4>Weather Forecast App</h4>
+                <p>Developed a real-time weather dashboard using React and public weather APIs.</p>
+            </div>
+        </section>
+
+        <!-- Contact Information Section -->
+        <section id="contact" class="extra-section">
+            <h3>Contact Information</h3>
+            <p>Email: pranshu.pandey@example.com | Phone: +91 7373X XXXXX</p>
+        </section>
+
+        <h4 align="right">PRANSHU PANDEY</h4>
+        <h4 align="right">2026B01010601</h4>
+        <h4 align="right">Roll NO. 54</h4>
+
+</body>
+</html>
